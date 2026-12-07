@@ -1,5 +1,4 @@
-// HIER deine echte Firmen-E-Mail-Adresse eintragen:
-const COMPANY_EMAIL = "DEINE-EMAIL@BEISPIEL.DE";
+const COMPANY_EMAIL = "NEUKÖLLNHUBE@gmail.com";
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
@@ -22,12 +21,6 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 document.getElementById("contactForm").addEventListener("submit", event => {
   event.preventDefault();
-  if (COMPANY_EMAIL === "DEINE-EMAIL@BEISPIEL.DE") {
-    document.getElementById("formNote").textContent =
-      "Bitte trage zuerst deine echte Firmen-E-Mail oben in der Datei script.js ein.";
-    return;
-  }
-
   const data = new FormData(event.currentTarget);
   const subject = encodeURIComponent("Anfrage über die Website – " + data.get("service"));
   const body = encodeURIComponent(
